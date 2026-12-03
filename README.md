@@ -5,7 +5,7 @@ Student ID: 101563789
 
 SkyCast is a React weather app that shows the current weather and a 5-day forecast for any city. It uses live data from the OpenWeatherMap API. The background theme changes with the weather (clear, clouds, rain, storm, snow, mist and night).
 
-**Live app:** LIVE_URL_HERE
+**Live app:** https://101563789-comp3123-labtest2.vercel.app
 **GitHub repo:** https://github.com/Swiper-kh/101563789_comp3123_labtest2
 
 ---
@@ -109,8 +109,11 @@ The app is hosted on Vercel. The `VITE_OWM_API_KEY` environment variable is set 
 ### Today's details and 5-day forecast
 ![Details](screenshots/02-details-forecast.png)
 
-### Search – a different city and theme
+### Search – Vancouver (rain theme)
 ![Search](screenshots/03-search.png)
+
+### Night theme – Tokyo
+![Night theme](screenshots/03b-night-theme.png)
 
 ### Fahrenheit toggle
 ![Fahrenheit](screenshots/04-fahrenheit.png)
@@ -120,6 +123,15 @@ The app is hosted on Vercel. The `VITE_OWM_API_KEY` environment variable is set 
 
 ### Mobile view
 ![Mobile](screenshots/06-mobile.png)
+
+### Hosted on Vercel
+![Vercel](screenshots/08-vercel.png)
+
+### API response – current weather endpoint
+![API weather](screenshots/09-api-weather.png)
+
+### API response – forecast endpoint
+![API forecast](screenshots/10-api-forecast.png)
 
 ---
 
